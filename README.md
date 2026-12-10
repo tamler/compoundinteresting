@@ -1,3 +1,5 @@
+> **DEPRECATED (2026-12-10):** The `compoundinterest.ing` data API, remote MCP server (`api.compoundinterest.ing/mcp`), CLI (`@compoundinteresting/cli`), and plugins have been **retired** and shut down. This repository is archived for reference only. See [compoundinterest.ing](https://compoundinterest.ing) for channel links.
+
 # Compound Interesting
 
 Source-backed US market intelligence for AI agents and terminals: insider
